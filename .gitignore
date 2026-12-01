@@ -21,3 +21,6 @@ report/maintained/
 **/*.quarto_ipynb
 
 .DS_Store
+
+# Rendering README.qmd writes the report here too; the tracked copy is report/.
+/coppock_2017a_report.pdf
